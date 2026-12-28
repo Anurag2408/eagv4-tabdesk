@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TabDesk</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="popup-mode">
+    <header class="topbar">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="TabDesk" />
+        <span>TabDesk</span>
+      </div>
+      <button id="sidepanel-btn" class="btn" type="button">Side Panel</button>
+    </header>
+    <nav class="nav-tabs">
+      <button class="nav-tab active" data-view="groups" type="button">Auto Grouper</button>
+      <button class="nav-tab" data-view="cleaner" type="button">Cleaner</button>
+      <button class="nav-tab" data-view="inbox" type="button">Daily Inbox</button>
+    </nav>
+    <main id="main" class="scroll-area"></main>
+    <footer class="footer">
+      <span id="foot-tabs">0 tabs</span>
+      <span>100% local · No login</span>
+    </footer>
+    <script src="popup.js"></script>
+  </body>
+</html>
