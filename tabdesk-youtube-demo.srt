@@ -1,0 +1,51 @@
+1
+00:00:00,200 --> 00:00:10,249
+TabDesk AI Triage — Chrome Extension (MV3), local Python server, and Gemini streaming.
+
+2
+00:00:10,599 --> 00:00:24,438
+TabDesk organizes my tabs. A local Python server asks Gemini for a plan and checks it.
+
+3
+00:00:24,788 --> 00:00:31,813
+AI Triage > Stream AI Triage Plan (model: gemini-3.5-flash-lite).
+
+4
+00:00:32,163 --> 00:00:39,210
+Tokens arrive live over Server-Sent Events as soon as Gemini responds.
+
+5
+00:00:39,560 --> 00:00:48,934
+The server streams chunks live and prepares strict Pydantic validation.
+
+6
+00:00:49,284 --> 00:01:04,876
+Valid JSON · 1 reply · First token 2.29s · total 2.44s · $0.00052.
+
+7
+00:01:05,226 --> 00:01:11,337
+Tick 'Test retry loop' and run again to cut the first reply short on purpose.
+
+8
+00:01:11,687 --> 00:01:22,940
+Reply 1 fails validation. The exact error goes back to Gemini for one retry.
+
+9
+00:01:23,290 --> 00:01:36,287
+Reply 1 failed validation, fixed by the retry — Valid JSON on reply 2.
+
+10
+00:01:36,637 --> 00:01:54,052
+Review & Apply shows tabs to close before confirming. Active & pinned tabs stay safe.
+
+11
+00:01:54,402 --> 00:02:04,838
+Apply Plan closes the duplicate and creates 3 colored Chrome tab groups.
+
+12
+00:02:05,188 --> 00:02:45,397
+RESULTS.md (partial baseline: 3/30 runs): Flash Lite is ~22.6x faster and ~13.7x cheaper.
+
+13
+00:02:45,747 --> 00:03:06,498
+Choice: gemini-3.5-flash-lite — fast streaming, tiny cost, strict validation. Thanks for watching!

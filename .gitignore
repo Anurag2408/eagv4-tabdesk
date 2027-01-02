@@ -7,3 +7,7 @@ coverage/
 .env*
 !.env.example
 .antigravity/
+.venv/
+__pycache__/
+.pytest_cache/
+.idea/

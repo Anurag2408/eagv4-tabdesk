@@ -1,0 +1,7 @@
+.idea/
+.DS_Store
+*.zip
+.venv/
+__pycache__/
+.pytest_cache/
+.env

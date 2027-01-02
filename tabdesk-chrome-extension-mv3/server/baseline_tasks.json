@@ -1,0 +1,229 @@
+[
+ {
+  "id": "task-research-sprint",
+  "name": "Research & Maps Sprint",
+  "goal": "Group arXiv mapping papers and OpenStreetMap docs, flag duplicates for closing, and select 2 deep papers for Read Tomorrow.",
+  "tabs": [
+   {
+    "id": "t1",
+    "title": "FedMap: Federated Vector Map Updates",
+    "url": "https://arxiv.org/abs/2610.36582",
+    "domain": "arxiv.org",
+    "lastActiveHoursAgo": 0.5,
+    "estMemoryMb": 120
+   },
+   {
+    "id": "t2",
+    "title": "FedMap: Federated Vector Map Updates",
+    "url": "https://arxiv.org/abs/2610.36582?utm_source=x",
+    "domain": "arxiv.org",
+    "lastActiveHoursAgo": 14,
+    "estMemoryMb": 120
+   },
+   {
+    "id": "t3",
+    "title": "OpenStreetMap Wiki — Lane Tagging",
+    "url": "https://wiki.openstreetmap.org/wiki/Lanes",
+    "domain": "wiki.openstreetmap.org",
+    "lastActiveHoursAgo": 2,
+    "estMemoryMb": 110
+   },
+   {
+    "id": "t4",
+    "title": "QGIS Vector Tile Styling Guide",
+    "url": "https://docs.qgis.org/latest/en/docs/",
+    "domain": "docs.qgis.org",
+    "lastActiveHoursAgo": 31,
+    "estMemoryMb": 160
+   },
+   {
+    "id": "t5",
+    "title": "LLM Landmark Routing Benchmark",
+    "url": "https://arxiv.org/abs/2504.10738",
+    "domain": "arxiv.org",
+    "lastActiveHoursAgo": 6,
+    "estMemoryMb": 130
+   }
+  ]
+ },
+ {
+  "id": "task-bugfix-cleanup",
+  "name": "Bug-Fix Tab Cleanup",
+  "goal": "Cluster GitHub PR and docs tabs together, close exact duplicate issue tab, and suspend stale design tab.",
+  "tabs": [
+   {
+    "id": "b1",
+    "title": "PR #142: Fix SSE reconnect backoff",
+    "url": "https://github.com/acme/web/pull/142",
+    "domain": "github.com",
+    "lastActiveHoursAgo": 0.2,
+    "estMemoryMb": 190
+   },
+   {
+    "id": "b2",
+    "title": "Issue #139: Timeout on large JSON",
+    "url": "https://github.com/acme/web/issues/139",
+    "domain": "github.com",
+    "lastActiveHoursAgo": 1.5,
+    "estMemoryMb": 180
+   },
+   {
+    "id": "b3",
+    "title": "Issue #139: Timeout on large JSON",
+    "url": "https://github.com/acme/web/issues/139#top",
+    "domain": "github.com",
+    "lastActiveHoursAgo": 19,
+    "estMemoryMb": 180
+   },
+   {
+    "id": "b4",
+    "title": "Chrome tabGroups API Reference",
+    "url": "https://developer.chrome.com/docs/extensions/reference/api/tabGroups",
+    "domain": "developer.chrome.com",
+    "lastActiveHoursAgo": 4,
+    "estMemoryMb": 140
+   },
+   {
+    "id": "b5",
+    "title": "Old Figma Wireframe v1",
+    "url": "https://www.figma.com/file/old-wireframe",
+    "domain": "figma.com",
+    "lastActiveHoursAgo": 48,
+    "estMemoryMb": 340
+   }
+  ]
+ },
+ {
+  "id": "task-eod-inbox",
+  "name": "Selective Day-End Inbox",
+  "goal": "Pick only long-form articles worth reading tomorrow, group active work tabs, and mark idle reference tabs to suspend.",
+  "tabs": [
+   {
+    "id": "e1",
+    "title": "Designing Local-First Browser Tools",
+    "url": "https://inkandswitch.com/local-first/",
+    "domain": "inkandswitch.com",
+    "lastActiveHoursAgo": 8,
+    "estMemoryMb": 110
+   },
+   {
+    "id": "e2",
+    "title": "Evaluating Structured JSON Reliability",
+    "url": "https://blog.example.dev/json-evals",
+    "domain": "blog.example.dev",
+    "lastActiveHoursAgo": 5,
+    "estMemoryMb": 105
+   },
+   {
+    "id": "e3",
+    "title": "Team Roadmap Q1 — Google Docs",
+    "url": "https://docs.google.com/document/d/roadmap",
+    "domain": "docs.google.com",
+    "lastActiveHoursAgo": 0.4,
+    "estMemoryMb": 280
+   },
+   {
+    "id": "e4",
+    "title": "Cloudflare Pricing Archive",
+    "url": "https://www.cloudflare.com/plans/",
+    "domain": "cloudflare.com",
+    "lastActiveHoursAgo": 62,
+    "estMemoryMb": 135
+   }
+  ]
+ },
+ {
+  "id": "task-ram-audit",
+  "name": "RAM & Stale Tab Audit",
+  "goal": "Prioritize closing duplicate heavy tabs and suspending 24h+ idle tabs while preserving active docs.",
+  "tabs": [
+   {
+    "id": "r1",
+    "title": "Figma Design System Tokens",
+    "url": "https://www.figma.com/file/tokens-v3",
+    "domain": "figma.com",
+    "lastActiveHoursAgo": 0.3,
+    "estMemoryMb": 360
+   },
+   {
+    "id": "r2",
+    "title": "Figma Design System Tokens",
+    "url": "https://www.figma.com/file/tokens-v3?ref=slack",
+    "domain": "figma.com",
+    "lastActiveHoursAgo": 28,
+    "estMemoryMb": 360
+   },
+   {
+    "id": "r3",
+    "title": "YouTube: Build Chrome Extensions MV3",
+    "url": "https://www.youtube.com/watch?v=abc123",
+    "domain": "youtube.com",
+    "lastActiveHoursAgo": 38,
+    "estMemoryMb": 310
+   },
+   {
+    "id": "r4",
+    "title": "Notion Sprint Board",
+    "url": "https://www.notion.so/sprint-board",
+    "domain": "notion.so",
+    "lastActiveHoursAgo": 0.8,
+    "estMemoryMb": 240
+   },
+   {
+    "id": "r5",
+    "title": "Stripe Webhook Docs",
+    "url": "https://docs.stripe.com/webhooks",
+    "domain": "docs.stripe.com",
+    "lastActiveHoursAgo": 55,
+    "estMemoryMb": 150
+   }
+  ]
+ },
+ {
+  "id": "task-mixed-reset",
+  "name": "Mixed Work & Reading Reset",
+  "goal": "Separate engineering, research, and personal travel/shopping tabs cleanly and suggest 1-2 reads for tomorrow.",
+  "tabs": [
+   {
+    "id": "m1",
+    "title": "TypeScript 5.8 Release Notes",
+    "url": "https://www.typescriptlang.org/docs/handbook/release-notes/",
+    "domain": "typescriptlang.org",
+    "lastActiveHoursAgo": 3,
+    "estMemoryMb": 120
+   },
+   {
+    "id": "m2",
+    "title": "Kyoto 5-Day Train Itinerary",
+    "url": "https://japan-guide.com/kyoto",
+    "domain": "japan-guide.com",
+    "lastActiveHoursAgo": 27,
+    "estMemoryMb": 140
+   },
+   {
+    "id": "m3",
+    "title": "GitHub — TabDesk Repository",
+    "url": "https://github.com/Anurag2408/eagv4-tabdesk",
+    "domain": "github.com",
+    "lastActiveHoursAgo": 0.1,
+    "estMemoryMb": 165
+   },
+   {
+    "id": "m4",
+    "title": "GitHub — TabDesk Repository",
+    "url": "https://github.com/Anurag2408/eagv4-tabdesk?tab=readme",
+    "domain": "github.com",
+    "lastActiveHoursAgo": 9,
+    "estMemoryMb": 165
+   },
+   {
+    "id": "m5",
+    "title": "Mechanical Keyboard Switches Guide",
+    "url": "https://switchdb.example.com/guide",
+    "domain": "switchdb.example.com",
+    "lastActiveHoursAgo": 44,
+    "estMemoryMb": 125
+   }
+  ]
+ }
+]

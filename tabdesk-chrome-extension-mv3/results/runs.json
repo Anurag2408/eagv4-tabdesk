@@ -1,0 +1,139 @@
+[
+ {
+  "model": "gemini-3.5-flash-lite",
+  "plan": {
+   "summary": "Closed duplicate mapping paper, suspended the QGIS guide due to inactivity, and organized active mapping tabs into thematic groups.",
+   "groups": [
+    {
+     "name": "Mapping Research",
+     "color": "blue",
+     "tabIds": [
+      "t1",
+      "t5"
+     ]
+    },
+    {
+     "name": "GIS Documentation",
+     "color": "green",
+     "tabIds": [
+      "t3",
+      "t4"
+     ]
+    }
+   ],
+   "closeCandidateIds": [
+    "t2"
+   ],
+   "suspendCandidateIds": [
+    "t4"
+   ],
+   "readTomorrowIds": [
+    "t1",
+    "t5"
+   ]
+  },
+  "attempts": 1,
+  "firstValid": true,
+  "finalValid": true,
+  "errors": [],
+  "latencyMs": 1751,
+  "ttftMs": 1505,
+  "inputTokens": 553,
+  "outputTokens": 173,
+  "costUsd": 0.0005984,
+  "taskId": "task-research-sprint",
+  "task": "Research & Maps Sprint",
+  "repeat": 1,
+  "success": true,
+  "failedChecks": [],
+  "at": "2026-12-31T09:30:16+00:00"
+ },
+ {
+  "model": "gemini-4-hydrogen",
+  "plan": {
+   "summary": "Grouped the arXiv mapping papers and GIS/OpenStreetMap documentation into two focused groups, flagged one duplicate tab for closing, scheduled the stale QGIS tab for suspension, and saved both arXiv papers for reading tomorrow.",
+   "groups": [
+    {
+     "name": "arXiv Mapping Papers",
+     "color": "blue",
+     "tabIds": [
+      "t1",
+      "t5"
+     ]
+    },
+    {
+     "name": "OSM & GIS Docs",
+     "color": "green",
+     "tabIds": [
+      "t3",
+      "t4"
+     ]
+    }
+   ],
+   "closeCandidateIds": [
+    "t2"
+   ],
+   "suspendCandidateIds": [
+    "t4"
+   ],
+   "readTomorrowIds": [
+    "t1",
+    "t5"
+   ]
+  },
+  "attempts": 1,
+  "firstValid": true,
+  "finalValid": true,
+  "errors": [],
+  "latencyMs": 55053,
+  "ttftMs": 54653,
+  "inputTokens": 1093,
+  "outputTokens": 731,
+  "costUsd": 0.007122,
+  "taskId": "task-research-sprint",
+  "task": "Research & Maps Sprint",
+  "repeat": 1,
+  "success": true,
+  "failedChecks": [],
+  "at": "2026-12-31T09:31:11+00:00"
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "plan": {
+   "summary": "Closed the duplicate issue tab, suspended the stale design tab, and grouped the active work and documentation tabs.",
+   "groups": [
+    {
+     "name": "GitHub and Docs",
+     "color": "blue",
+     "tabIds": [
+      "b1",
+      "b2",
+      "b4"
+     ]
+    }
+   ],
+   "closeCandidateIds": [
+    "b3"
+   ],
+   "suspendCandidateIds": [
+    "b5"
+   ],
+   "readTomorrowIds": []
+  },
+  "attempts": 1,
+  "firstValid": true,
+  "finalValid": true,
+  "errors": [],
+  "latencyMs": 3132,
+  "ttftMs": 3067,
+  "inputTokens": 560,
+  "outputTokens": 112,
+  "costUsd": 0.000448,
+  "taskId": "task-bugfix-cleanup",
+  "task": "Bug-Fix Tab Cleanup",
+  "repeat": 1,
+  "success": true,
+  "failedChecks": [],
+  "at": "2026-12-31T09:31:15+00:00"
+ }
+]

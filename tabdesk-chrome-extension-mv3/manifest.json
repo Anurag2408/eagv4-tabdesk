@@ -1,13 +1,16 @@
 {
   "manifest_version": 3,
   "name": "TabDesk — Tab & Workspace Manager",
-  "version": "1.0.0",
-  "description": "Auto-group tabs by project, clean duplicate and 24h+ stale tabs safely, suspend inactive tabs, and sweep open tabs into a daily Read Tomorrow checklist. 100% local.",
+  "version": "2.1.0",
+  "description": "Auto-group tabs by project, clean duplicate and 24h+ stale tabs, selective Daily Inbox, and streaming AI Triage with validated JSON.",
   "permissions": [
     "tabs",
     "tabGroups",
     "storage",
     "sidePanel"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
   ],
   "background": {
     "service_worker": "background.js"
