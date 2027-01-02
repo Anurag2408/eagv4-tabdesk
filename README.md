@@ -17,3 +17,19 @@ How to install:
 2. Open chrome://extensions and turn on Developer mode.
 3. Click "Load unpacked" and select the extracted folder.
 4. Pin TabDesk to your Chrome toolbar.
+
+---
+
+## Web App & Backends (TabDesk + GeoDigest)
+
+This repository also includes the React/Vite web app, Node/Express backend (`server.ts`), and Python backend (`python-backend/`).
+
+**Prerequisites:** Node.js
+
+1. Install dependencies:
+   `npm install`
+2. Set `GEMINI_API_KEY` in `.env.local` (see `.env.example`)
+3. Run the app:
+   `npm run dev`
+
+See [python-backend/README.md](python-backend/README.md) for the Python backend and [RESULTS.md](RESULTS.md) for benchmark results.
